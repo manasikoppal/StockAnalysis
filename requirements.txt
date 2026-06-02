@@ -1,0 +1,8 @@
+crewai
+crewai-tools
+yfinance
+streamlit
+plotly
+pandas
+requests
+python-dotenv
