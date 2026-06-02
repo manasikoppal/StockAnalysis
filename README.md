@@ -10,7 +10,6 @@ An AI-powered stock research tool that generates professional BUY / HOLD / SELL 
 - Project Structure
 - Getting Started
 - Alternative Setup Options
-- Sample Output
 - Key Technical Decisions
 - Known Limitations
 - Future Improvements
@@ -34,8 +33,13 @@ Enter ticker: AAPL
 → News Analyst Agent fetches headlines, sector info
 → Research Agent synthesizes → BUY/HOLD/SELL report
 
-## Multi-Agent Architecture
-The system uses a sequential multi-agent pipeline — each agent has a specialized role and passes its output to the next:
+The system uses a **sequential multi-agent pipeline** — each agent has a specialized role and passes its output to the next:
+ 
+ ##  Multi-Agent Architecture
+ 
+The system uses a **sequential multi-agent pipeline** — each agent has a specialized role and passes its output to the next:
+```
+
 ┌──────────────────────────┐      ┌──────────────────────────┐
 │    Stock Data Analyst    │      │   Financial News Analyst  │
 │                          │      │                           │
@@ -66,7 +70,7 @@ The system uses a sequential multi-agent pipeline — each agent has a specializ
             │  • Risks to Consider          │
             │  • BUY / HOLD / SELL          │
             └───────────────────────────────┘
-
+```
 ### Why 3 Agents?
  
 | Design Choice | Reasoning |
